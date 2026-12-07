@@ -38,7 +38,7 @@ These steps need to be done even if you only want the "Enhanced Overlay" to work
 
 2. Open `%LocalAppData%\Ragnarock\Saved\Config\WindowsNoEditor\Game.ini` and make sure these lines are in there:
     ```ini
-    CustomSocketURL="ws://{localIPv4}:8033/"
+    CustomSocketURL="ws://{localIPv4}:8033"
     CustomSocketIsEnabled=True
     ```
     Remember to replace `{localIPv4}` with your local IP address - this can be checked by e.g. running `ipconfig` in the command line.
