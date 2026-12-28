@@ -172,6 +172,12 @@ This step completes the original idea of implementing statistics and added some 
 ## Screenshot v2 overlay
 
 ![Overlay Screenshots](ragnarock-overlays-screenshots-github-v2.jpg)
+Use `overlay.html`.
+
+## Screenshot v2 overlay with graph
+
+![Overlay Screenshots](ragnarock-overlays-screenshots-github-v2-with-graph.png)
+Use `overlay-with-graph.html` instead.
 
 ---
 
